@@ -1,7 +1,7 @@
 #include <stdio.h>
 #include <windows.h>
 #include <string.h>
-// 00010110 -> 01001
+
 void createStr(char *str){
     int strCorrect;
     do{
@@ -57,12 +57,9 @@ int main(){
     char str[100];
 
     createStr(str);
+    revers(str);
     deletZero(str);
 
-    int n3 = strlen(str)-1;
-    printf("\n[%s], len=%d",str, n3);
-
-    revers(str);
-    printf("\n(%s)",str);
+    printf("%s",str);
     return 0;
 }
