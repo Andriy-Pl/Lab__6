@@ -5,7 +5,8 @@
 void countLatter(char *str){
     int n = strlen(str);
     strlwr(str);
-    char letter='a';
+    char letter= 'a';
+    int counter = 0;
 
     while (letter<='z')
     {
@@ -15,9 +16,11 @@ void countLatter(char *str){
         }
         if(count>1){
             printf("\nЛітера \"%c\" зустрічається %d разів",letter,count);
+            counter++;
         }
         letter++;
-    }   
+    }  
+    if(counter==0) printf("Повторювальних літер немає"); 
 }
 int main(){
     SetConsoleOutputCP(CP_UTF8);
@@ -26,8 +29,6 @@ int main(){
     printf("Введіть текст: ");
     fgets(str, 100, stdin);
     countLatter(str);
-
-    printf("%d-%d",'а','я');
 
     return 0;
 }
